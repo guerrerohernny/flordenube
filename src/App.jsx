@@ -1,7 +1,29 @@
 import React, { useEffect, useMemo, useState } from 'react'
-import { Clock3, Coffee, Instagram, MapPin, Menu as MenuIcon, Minus, Plus, Send, ShoppingBag, X, Copy, Check, ChevronRight, Sparkles } from 'lucide-react'
+import { Clock3, Coffee, MapPin, Menu as MenuIcon, Minus, Plus, Send, ShoppingBag, X, Copy, Check, ChevronRight, Sparkles } from 'lucide-react'
 import { business } from './data/config'
 import { categories, menu } from './data/menu'
+
+
+function InstagramIcon({ size = 18, ...props }) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      {...props}
+    >
+      <rect width="18" height="18" x="3" y="3" rx="5" ry="5" />
+      <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+      <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+    </svg>
+  )
+}
 
 const money = (n) => new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN', maximumFractionDigits: 0 }).format(n)
 
@@ -169,7 +191,7 @@ function App() {
       </section>
     </main>
 
-    <footer><div className="brand-mark large">Flor <span>de</span> nube</div><p>Primero un café.</p><div><a href={business.instagram} target="_blank"><Instagram size={18}/> Instagram</a><a href={`https://wa.me/${business.whatsapp}`} target="_blank"><Send size={18}/> WhatsApp</a></div></footer>
+    <footer><div className="brand-mark large">Flor <span>de</span> nube</div><p>Primero un café.</p><div><a href={business.instagram} target="_blank"><InstagramIcon size={18}/> Instagram</a><a href={`https://wa.me/${business.whatsapp}`} target="_blank"><Send size={18}/> WhatsApp</a></div></footer>
 
     <div className="mobile-dock"><a href="#menu"><MenuIcon/>Menú</a><a href={business.maps} target="_blank"><MapPin/>Llegar</a><button onClick={()=>setCartOpen(true)}><ShoppingBag/>Pedido {count>0&&`· ${count}`}</button></div>
 
