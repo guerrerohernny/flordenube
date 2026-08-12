@@ -1,0 +1,28 @@
+export const business = {
+  name: 'Flor de Nube',
+  tagline: 'Primero un café.',
+  subtitle: 'Café de especialidad & repostería',
+  timezone: 'America/Mazatlan',
+  whatsapp: '526671042846',
+  instagram: 'https://www.instagram.com/flordenubecln?igsh=eWRvcGNjd3VvenZx',
+  maps: 'https://maps.app.goo.gl/AhhKhb4rvKccUMcB8?g_st=ic',
+  googleProfile: 'https://www.google.com/maps/search/?api=1&query=Flor+de+Nube+Culiacan',
+  pickupIntervals: [5, 10, 15, 20, 25, 30],
+  lastOrderBufferMinutes: 0,
+  businessHours: {
+    0: null,
+    1: { open: '08:30', close: '18:00' },
+    2: { open: '08:30', close: '18:00' },
+    3: { open: '08:30', close: '18:00' },
+    4: { open: '08:30', close: '18:00' },
+    5: { open: '08:30', close: '18:00' },
+    6: { open: '08:30', close: '18:00' },
+  },
+  payment: {
+    method: 'transfer',
+    bank: 'Santander',
+    accountHolder: 'Jesús Miguel Cano Espinoza',
+    accountNumber: '5579070166077092',
+    note: 'Tu pedido se comienza a preparar una vez confirmado el pago por WhatsApp.',
+  },
+}
